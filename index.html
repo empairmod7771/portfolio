@@ -131,8 +131,11 @@
   </div>
 </div>
 
-<script src="data/site.js"></script>
-<script src="data/works.js"></script>
-<script src="assets/app.js"></script>
+<script>
+  // Метка времени в адресе: браузер не берёт старую копию из кэша и после публикации сразу видит новые работы.
+  ["data/site.js", "data/works.js", "assets/app.js"].forEach(function (s) {
+    document.write('<script src="' + s + '?v=' + Date.now() + '"><\/script>');
+  });
+</script>
 </body>
 </html>
