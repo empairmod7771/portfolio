@@ -4,6 +4,63 @@
 // Формат JSON: строки в двойных кавычках, запятые между полями.
 window.WORKS = [
   {
+    "id": "11-30-vse-na-tebya-smotryat",
+    "title": "Все на тебя смотрят",
+    "desc": "",
+    "date": "2026-11-30",
+    "type": "short",
+    "video": "media/11-30-vse-na-tebya-smotryat/video.mp4",
+    "poster": "media/11-30-vse-na-tebya-smotryat/poster.jpg",
+    "preview": "media/11-30-vse-na-tebya-smotryat/preview.mp4",
+    "duration": 49,
+    "w": 1080,
+    "h": 1920,
+    "tags": [
+      "Субтитры",
+      "Наезды камеры",
+      "Графика",
+      "Звук"
+    ]
+  },
+  {
+    "id": "11-26-stallone-prodal-sobaku",
+    "title": "Сталлоне продал собаку",
+    "desc": "",
+    "date": "2026-11-26",
+    "type": "short",
+    "video": "media/11-26-stallone-prodal-sobaku/video.mp4",
+    "poster": "media/11-26-stallone-prodal-sobaku/poster.jpg",
+    "preview": "media/11-26-stallone-prodal-sobaku/preview.mp4",
+    "duration": 52,
+    "w": 1080,
+    "h": 1920,
+    "tags": [
+      "Субтитры",
+      "Наезды камеры",
+      "Графика",
+      "Звук"
+    ]
+  },
+  {
+    "id": "11-26-mozhno-li-kinut-mfo",
+    "title": "Можно ли кинуть мфо",
+    "desc": "",
+    "date": "2026-11-26",
+    "type": "short",
+    "video": "media/11-26-mozhno-li-kinut-mfo/video.mp4",
+    "poster": "media/11-26-mozhno-li-kinut-mfo/poster.jpg",
+    "preview": "media/11-26-mozhno-li-kinut-mfo/preview.mp4",
+    "duration": 63,
+    "w": 1080,
+    "h": 1920,
+    "tags": [
+      "Субтитры",
+      "Наезды камеры",
+      "Графика",
+      "Звук"
+    ]
+  },
+  {
     "id": "11-27-myshlenie-bednyh-i-bogatyh-7-razlichij",
     "title": "Мышление бедных и богатых 7 различий",
     "desc": "",
