@@ -4,6 +4,25 @@
 // Формат JSON: строки в двойных кавычках, запятые между полями.
 window.WORKS = [
   {
+    "id": "11-30-pochemu-zarplata-rastet-a-deneg-ne-bolshe",
+    "title": "Почему зарплата растёт, а денег не больше",
+    "desc": "",
+    "date": "2026-11-30",
+    "type": "short",
+    "video": "media/11-30-pochemu-zarplata-rastet-a-deneg-ne-bolshe/video.mp4",
+    "poster": "media/11-30-pochemu-zarplata-rastet-a-deneg-ne-bolshe/poster.jpg",
+    "preview": "media/11-30-pochemu-zarplata-rastet-a-deneg-ne-bolshe/preview.mp4",
+    "duration": 52,
+    "w": 1080,
+    "h": 1920,
+    "tags": [
+      "Субтитры",
+      "Наезды камеры",
+      "Графика",
+      "Звук"
+    ]
+  },
+  {
     "id": "11-30-vse-na-tebya-smotryat",
     "title": "Все на тебя смотрят",
     "desc": "",
